@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="product-title">Product - HeatVault | Authentic Sneaker Drops & Resale Marketplace</title>
+    <meta name="description" id="product-description" content="Shop authentic sneakers at HeatVault. Verified kicks, premium resale prices, and global shipping.">
+    <meta name="keywords" content="authentic sneakers, sneaker resale, buy rare shoes online, heat drops, sneaker marketplace">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product.css">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json" id="product-schema">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "",
+        "description": "",
+        "image": "",
+        "brand": {
+            "@type": "Brand",
+            "name": ""
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">🔥 HeatVault</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <a href="cart.html" class="cart-link">
+                    🛒 <span class="cart-count">0</span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="shop.html">Shop</a>
+                <span>/</span>
+                <span id="breadcrumb-product">Product</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-container">
+                <!-- Product Images -->
+                <div class="product-images">
+                    <div class="main-image-container">
+                        <img id="main-image" src="" alt="" class="main-image">
+                        <div class="image-zoom-overlay" id="zoom-overlay">
+                            <img id="zoomed-image" src="" alt="">
+                        </div>
+                    </div>
+                    <div class="thumbnail-images" id="thumbnail-images">
+                        <!-- Thumbnails will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info">
+                    <div class="product-breadcrumb">
+                        <span id="product-brand" class="product-brand">Brand</span>
+                    </div>
+                    <h1 id="product-name" class="product-name">Product Name</h1>
+                    <div class="product-price-container">
+                        <span id="product-price" class="product-price">$0</span>
+                        <span class="price-label">Resale Price</span>
+                    </div>
+                    
+                    <!-- Size Selection -->
+                    <div class="size-selection">
+                        <label for="size-select">Size</label>
+                        <select id="size-select" class="size-select">
+                            <option value="">Select Size</option>
+                        </select>
+                        <div class="size-chart-link">
+                            <a href="#" onclick="showSizeChart()">Size Chart</a>
+                        </div>
+                    </div>
+
+                    <!-- Stock Status -->
+                    <div class="stock-status" id="stock-status">
+                        <span class="stock-indicator"></span>
+                        <span class="stock-text">Checking availability...</span>
+                    </div>
+
+                    <!-- Add to Cart -->
+                    <div class="add-to-cart-section">
+                        <button id="add-to-cart-btn" class="btn btn-primary add-to-cart-btn" disabled>
+                            Select Size
+                        </button>
+                        <div class="cart-feedback" id="cart-feedback"></div>
+                    </div>
+
+                    <!-- Product Features -->
+                    <div class="product-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>100% Authentic</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🚚</span>
+                            <span>Free Worldwide Shipping</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🛡️</span>
+                            <span>Authentication Guarantee</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">↩️</span>
+                            <span>30-Day Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tabs-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="description">Description</button>
+                    <button class="tab-btn" data-tab="authenticity">Authenticity</button>
+                    <button class="tab-btn" data-tab="shipping">Shipping</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div id="description" class="tab-panel active">
+                        <h3>Product Description</h3>
+                        <p id="product-description-text">Loading description...</p>
+                    </div>
+                    
+                    <div id="authenticity" class="tab-panel">
+                        <h3>Authenticity Guarantee</h3>
+                        <p>Every sneaker in our vault undergoes rigorous authentication by our expert team. We use advanced verification techniques including:</p>
+                        <ul>
+                            <li>Professional authentication by certified experts</li>
+                            <li>Advanced imaging technology for detailed inspection</li>
+                            <li>Database verification against known authentic pairs</li>
+                            <li>Material and construction analysis</li>
+                        </ul>
+                        <p id="authenticity-details">Loading authenticity details...</p>
+                    </div>
+                    
+                    <div id="shipping" class="tab-panel">
+                        <h3>Shipping Information</h3>
+                        <p>We offer fast, secure shipping worldwide:</p>
+                        <ul>
+                            <li>Free worldwide shipping on all orders</li>
+                            <li>2-5 business days delivery time</li>
+                            <li>Secure packaging with tracking</li>
+                            <li>Insurance included on all shipments</li>
+                        </ul>
+                        <p id="shipping-details">Loading shipping details...</p>
+                    </div>
+                    
+                    <div id="reviews" class="tab-panel">
+                        <h3>Customer Reviews</h3>
+                        <div class="reviews-summary">
+                            <div class="rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">4.9/5 (127 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="reviews-list">
+                            <div class="review">
+                                <div class="review-header">
+                                    <span class="reviewer-name">SneakerHead23</span>
+                                    <span class="review-rating">★★★★★</span>
+                                </div>
+                                <p class="review-text">"Perfect condition, authentic as promised. Fast shipping and great packaging!"</p>
+                            </div>
+                            <div class="review">
+                                <div class="review-header">
+                                    <span class="reviewer-name">JordanCollector</span>
+                                    <span class="review-rating">★★★★★</span>
+                                </div>
+                                <p class="review-text">"Amazing quality and service. Will definitely buy again!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2 class="section-title">You Might Also Like</h2>
+            <div class="products-grid" id="related-products">
+                <!-- Related products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Size Chart Modal -->
+    <div class="modal" id="size-chart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Size Chart</h3>
+                <button class="modal-close" onclick="closeSizeChart()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="size-chart">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>US Size</th>
+                                <th>UK Size</th>
+                                <th>EU Size</th>
+                                <th>CM</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>8</td><td>7</td><td>41</td><td>26</td></tr>
+                            <tr><td>8.5</td><td>7.5</td><td>41.5</td><td>26.5</td></tr>
+                            <tr><td>9</td><td>8</td><td>42</td><td>27</td></tr>
+                            <tr><td>9.5</td><td>8.5</td><td>42.5</td><td>27.5</td></tr>
+                            <tr><td>10</td><td>9</td><td>43</td><td>28</td></tr>
+                            <tr><td>10.5</td><td>9.5</td><td>43.5</td><td>28.5</td></tr>
+                            <tr><td>11</td><td>10</td><td>44</td><td>29</td></tr>
+                            <tr><td>11.5</td><td>10.5</td><td>44.5</td><td>29.5</td></tr>
+                            <tr><td>12</td><td>11</td><td>45</td><td>30</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🔥 HeatVault</h4>
+                    <p>The ultimate destination for authentic sneaker drops and rare kicks.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📷 Instagram</a>
+                        <a href="#" class="social-link">🎵 TikTok</a>
+                        <a href="#" class="social-link">📺 YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h5>Shop</h5>
+                    <ul>
+                        <li><a href="shop.html">All Products</a></li>
+                        <li><a href="shop.html?brand=nike">Nike</a></li>
+                        <li><a href="shop.html?brand=jordan">Jordan</a></li>
+                        <li><a href="shop.html?brand=adidas">Adidas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Legal</h5>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Authenticity Guarantee</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HeatVault. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

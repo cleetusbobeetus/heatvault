@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeatVault — Authentic Sneaker Drops & Resale Marketplace</title>
+    <meta name="description" content="Shop the latest authentic sneakers and rare drops at HeatVault. Verified kicks, premium resale prices, and global shipping.">
+    <meta name="keywords" content="authentic sneakers, sneaker resale, buy rare shoes online, heat drops, sneaker marketplace">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "HeatVault",
+        "description": "Premium sneaker resale platform showcasing hype releases and collectible kicks",
+        "url": "https://heatvault.com",
+        "logo": "https://heatvault.com/logo.png",
+        "sameAs": [
+            "https://instagram.com/heatvault",
+            "https://tiktok.com/@heatvault",
+            "https://youtube.com/heatvault"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">🔥 HeatVault</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <a href="cart.html" class="cart-link">
+                    🛒 <span class="cart-count">0</span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Unlock the Heat</h1>
+            <p class="hero-subtitle">Authentic Sneakers. Verified Drops.</p>
+            <p class="hero-description">Discover the rarest kicks and hottest drops from the most trusted sneaker marketplace</p>
+            <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                <a href="#featured" class="btn btn-secondary">Explore Drops</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="sneaker-showcase">
+                <div class="sneaker-card featured-sneaker">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=400&fit=crop" alt="Air Jordan 1 Retro High OG Chicago" class="sneaker-image">
+                    <div class="sneaker-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-badges">
+        <div class="container">
+            <div class="badges-grid">
+                <div class="badge">
+                    <div class="badge-icon">✓</div>
+                    <span>100% Authentic</span>
+                </div>
+                <div class="badge">
+                    <div class="badge-icon">🛡️</div>
+                    <span>Verified Sellers</span>
+                </div>
+                <div class="badge">
+                    <div class="badge-icon">🚚</div>
+                    <span>Global Shipping</span>
+                </div>
+                <div class="badge">
+                    <div class="badge-icon">💎</div>
+                    <span>Premium Quality</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured" class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Heat</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            <div class="section-cta">
+                <a href="shop.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="brand-story">
+        <div class="container">
+            <div class="story-content">
+                <h2>Born from the Streets</h2>
+                <p>HeatVault was founded by sneakerheads, for sneakerheads. We understand the passion, the hunt, and the thrill of finding that perfect pair. Our mission is simple: connect authentic sneaker enthusiasts with the rarest, most sought-after kicks in the game.</p>
+                <p>Every sneaker in our vault is meticulously verified by our expert authentication team. We don't just sell shoes – we curate culture, preserve history, and fuel the fire that keeps the sneaker community burning bright.</p>
+                <div class="story-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Verified Sneakers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Authenticity Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>Stay in the Loop</h3>
+                <p>Get exclusive access to new drops, restocks, and limited releases</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🔥 HeatVault</h4>
+                    <p>The ultimate destination for authentic sneaker drops and rare kicks.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📷 Instagram</a>
+                        <a href="#" class="social-link">🎵 TikTok</a>
+                        <a href="#" class="social-link">📺 YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h5>Shop</h5>
+                    <ul>
+                        <li><a href="shop.html">All Products</a></li>
+                        <li><a href="shop.html?brand=nike">Nike</a></li>
+                        <li><a href="shop.html?brand=jordan">Jordan</a></li>
+                        <li><a href="shop.html?brand=adidas">Adidas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Legal</h5>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Authenticity Guarantee</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HeatVault. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
